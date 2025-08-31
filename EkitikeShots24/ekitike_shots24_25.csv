@@ -1,0 +1,118 @@
+id,minute,result,X,Y,xG,player,h_a,player_id,situation,season,shotType,match_id,h_team,a_team,h_goals,a_goals,date,player_assisted,lastAction
+586319,4,MissedShots,0.92,0.5329999923706055,0.09898971766233444,Hugo Ekitike,a,8995,FromCorner,2024,LeftFoot,27748,Borussia Dortmund,Eintracht Frankfurt,2,0,2024-08-24 16:30:00,,BallTouch
+586323,26,BlockedShot,0.774000015258789,0.29399999618530276,0.013836903497576714,Hugo Ekitike,a,8995,OpenPlay,2024,RightFoot,27748,Borussia Dortmund,Eintracht Frankfurt,2,0,2024-08-24 16:30:00,Omar Marmoush,TakeOn
+586327,38,SavedShot,0.8869999694824219,0.5129999923706055,0.1473744809627533,Hugo Ekitike,a,8995,OpenPlay,2024,RightFoot,27748,Borussia Dortmund,Eintracht Frankfurt,2,0,2024-08-24 16:30:00,Omar Marmoush,Pass
+589004,15,MissedShots,0.98,0.32799999237060545,0.05439072102308273,Hugo Ekitike,h,8995,OpenPlay,2024,RightFoot,27756,Eintracht Frankfurt,Hoffenheim,3,1,2024-08-31 13:30:00,Mario Götze,Chipped
+589006,23,Goal,0.97,0.5609999847412109,0.9571093320846558,Hugo Ekitike,h,8995,OpenPlay,2024,LeftFoot,27756,Eintracht Frankfurt,Hoffenheim,3,1,2024-08-31 13:30:00,Omar Marmoush,TakeOn
+590619,36,MissedShots,0.8159999847412109,0.4540000152587891,0.033340029418468475,Hugo Ekitike,a,8995,SetPiece,2024,RightFoot,27764,Wolfsburg,Eintracht Frankfurt,1,2,2024-09-14 13:30:00,Omar Marmoush,Pass
+590626,63,SavedShot,0.7669999694824219,0.5690000152587891,0.03448779135942459,Hugo Ekitike,a,8995,OpenPlay,2024,RightFoot,27764,Wolfsburg,Eintracht Frankfurt,1,2,2024-09-14 13:30:00,Niels Nkounkou,Pass
+592665,24,MissedShots,0.9740000152587891,0.47099998474121096,0.8069641590118408,Hugo Ekitike,h,8995,OpenPlay,2024,Head,27774,Eintracht Frankfurt,Borussia M.Gladbach,2,0,2024-09-21 16:30:00,Omar Marmoush,Rebound
+592677,46,MissedShots,0.9269999694824219,0.5529999923706055,0.058658450841903687,Hugo Ekitike,h,8995,SetPiece,2024,Head,27774,Eintracht Frankfurt,Borussia M.Gladbach,2,0,2024-09-21 16:30:00,Farès Chaïbi,Aerial
+592678,49,BlockedShot,0.8480000305175781,0.37599998474121094,0.07722918689250946,Hugo Ekitike,h,8995,OpenPlay,2024,RightFoot,27774,Eintracht Frankfurt,Borussia M.Gladbach,2,0,2024-09-21 16:30:00,Ansgar Knauff,Pass
+592688,62,SavedShot,0.9159999847412109,0.3870000076293945,0.4132309854030609,Hugo Ekitike,h,8995,OpenPlay,2024,RightFoot,27774,Eintracht Frankfurt,Borussia M.Gladbach,2,0,2024-09-21 16:30:00,Omar Marmoush,Pass
+596331,34,Goal,0.9019999694824219,0.3920000076293945,0.4174211323261261,Hugo Ekitike,h,8995,OpenPlay,2024,RightFoot,27787,Eintracht Frankfurt,Bayern Munich,3,3,2024-10-06 15:30:00,Omar Marmoush,Pass
+596335,44,SavedShot,0.7390000152587891,0.77,0.010515348054468632,Hugo Ekitike,h,8995,OpenPlay,2024,RightFoot,27787,Eintracht Frankfurt,Bayern Munich,3,3,2024-10-06 15:30:00,Farès Chaïbi,TakeOn
+596342,63,MissedShots,0.875999984741211,0.644000015258789,0.008830072358250618,Hugo Ekitike,h,8995,OpenPlay,2024,Head,27787,Eintracht Frankfurt,Bayern Munich,3,3,2024-10-06 15:30:00,Mahmoud Dahoud,Aerial
+596998,57,MissedShots,0.7880000305175782,0.620999984741211,0.029413076117634773,Hugo Ekitike,a,8995,OpenPlay,2024,LeftFoot,27796,Bayer Leverkusen,Eintracht Frankfurt,2,1,2024-10-19 13:30:00,Hugo Larsson,Pass
+597001,67,BlockedShot,0.8580000305175781,0.625999984741211,0.05311727151274681,Hugo Ekitike,a,8995,SetPiece,2024,RightFoot,27796,Bayer Leverkusen,Eintracht Frankfurt,2,1,2024-10-19 13:30:00,,None
+597010,90,BlockedShot,0.9409999847412109,0.5359999847412109,0.46324849128723145,Hugo Ekitike,a,8995,OpenPlay,2024,Head,27796,Bayer Leverkusen,Eintracht Frankfurt,2,1,2024-10-19 13:30:00,,Aerial
+599046,44,BlockedShot,0.7230000305175781,0.4879999923706055,0.025768674910068512,Hugo Ekitike,a,8995,OpenPlay,2024,RightFoot,27811,Union Berlin,Eintracht Frankfurt,1,1,2024-10-27 16:30:00,Robin Koch,Pass
+599953,8,Goal,0.8919999694824219,0.5670000076293945,0.11186543107032776,Hugo Ekitike,h,8995,OpenPlay,2024,RightFoot,27817,Eintracht Frankfurt,Bochum,7,2,2024-11-02 14:30:00,Omar Marmoush,Pass
+599968,52,BlockedShot,0.7719999694824219,0.5640000152587891,0.040183596312999725,Hugo Ekitike,h,8995,OpenPlay,2024,RightFoot,27817,Eintracht Frankfurt,Bochum,7,2,2024-11-02 14:30:00,Mahmoud Dahoud,Pass
+599974,68,Goal,0.9169999694824219,0.605,0.46488797664642334,Hugo Ekitike,h,8995,OpenPlay,2024,RightFoot,27817,Eintracht Frankfurt,Bochum,7,2,2024-11-02 14:30:00,Mahmoud Dahoud,Throughball
+602247,44,Goal,0.965,0.44599998474121094,0.464670866727829,Hugo Ekitike,a,8995,FromCorner,2024,Head,27823,VfB Stuttgart,Eintracht Frankfurt,2,3,2024-11-10 16:30:00,Omar Marmoush,Cross
+603051,11,BlockedShot,0.955,0.43099998474121093,0.554683268070221,Hugo Ekitike,h,8995,OpenPlay,2024,RightFoot,27836,Eintracht Frankfurt,Werder Bremen,1,0,2024-11-23 17:30:00,Ellyes Skhiri,Pass
+603053,12,SavedShot,0.9569999694824218,0.6709999847412109,0.07548897713422775,Hugo Ekitike,h,8995,OpenPlay,2024,RightFoot,27836,Eintracht Frankfurt,Werder Bremen,1,0,2024-11-23 17:30:00,Arthur Theate,TakeOn
+603054,20,BlockedShot,0.840999984741211,0.455,0.11901284009218216,Hugo Ekitike,h,8995,OpenPlay,2024,RightFoot,27836,Eintracht Frankfurt,Werder Bremen,1,0,2024-11-23 17:30:00,Mario Götze,Throughball
+603065,58,BlockedShot,0.775,0.5509999847412109,0.04218432307243347,Hugo Ekitike,h,8995,OpenPlay,2024,RightFoot,27836,Eintracht Frankfurt,Werder Bremen,1,0,2024-11-23 17:30:00,Omar Marmoush,Pass
+604943,87,BlockedShot,0.8959999847412109,0.3940000152587891,0.13788890838623047,Hugo Ekitike,a,8995,OpenPlay,2024,RightFoot,27843,FC Heidenheim,Eintracht Frankfurt,0,4,2024-12-01 16:30:00,Ansgar Knauff,Pass
+604945,90,SavedShot,0.7559999847412109,0.49,0.12420310825109482,Hugo Ekitike,a,8995,OpenPlay,2024,RightFoot,27843,FC Heidenheim,Eintracht Frankfurt,0,4,2024-12-01 16:30:00,Ellyes Skhiri,TakeOn
+604947,93,Goal,0.975999984741211,0.53,0.9698761701583862,Hugo Ekitike,a,8995,OpenPlay,2024,LeftFoot,27843,FC Heidenheim,Eintracht Frankfurt,0,4,2024-12-01 16:30:00,Ansgar Knauff,Pass
+605725,54,Goal,0.970999984741211,0.53,0.6520076394081116,Hugo Ekitike,h,8995,OpenPlay,2024,RightFoot,27858,Eintracht Frankfurt,Augsburg,2,2,2024-12-07 14:30:00,Ansgar Knauff,HeadPass
+605730,63,BlockedShot,0.8640000152587891,0.46599998474121096,0.10657034814357758,Hugo Ekitike,h,8995,OpenPlay,2024,RightFoot,27858,Eintracht Frankfurt,Augsburg,2,2,2024-12-07 14:30:00,Omar Marmoush,Pass
+607808,26,MissedShots,0.8719999694824219,0.37799999237060544,0.027518372982740402,Hugo Ekitike,a,8995,SetPiece,2024,RightFoot,27859,RasenBallsport Leipzig,Eintracht Frankfurt,2,1,2024-12-15 18:30:00,Nathaniel Brown,Cross
+607810,29,MissedShots,0.96,0.625999984741211,0.07437977194786072,Hugo Ekitike,a,8995,OpenPlay,2024,LeftFoot,27859,RasenBallsport Leipzig,Eintracht Frankfurt,2,1,2024-12-15 18:30:00,,Rebound
+607812,31,BlockedShot,0.7619999694824219,0.5370000076293945,0.022918596863746643,Hugo Ekitike,a,8995,SetPiece,2024,RightFoot,27859,RasenBallsport Leipzig,Eintracht Frankfurt,2,1,2024-12-15 18:30:00,Mahmoud Dahoud,Pass
+608251,22,MissedShots,0.735,0.51,0.016940224915742874,Hugo Ekitike,h,8995,OpenPlay,2024,RightFoot,27871,Eintracht Frankfurt,Mainz 05,1,3,2024-12-21 14:30:00,Oscar Højlund,BallRecovery
+608256,41,SavedShot,0.8069999694824219,0.5179999923706055,0.045190807431936264,Hugo Ekitike,h,8995,OpenPlay,2024,RightFoot,27871,Eintracht Frankfurt,Mainz 05,1,3,2024-12-21 14:30:00,Farès Chaïbi,TakeOn
+610712,27,ShotOnPost,0.9459999847412109,0.4520000076293945,0.9029312133789062,Hugo Ekitike,a,8995,OpenPlay,2024,RightFoot,27885,St. Pauli,Eintracht Frankfurt,0,1,2025-01-11 14:30:00,,TakeOn
+610723,40,SavedShot,0.950999984741211,0.40299999237060546,0.46454131603240967,Hugo Ekitike,a,8995,OpenPlay,2024,RightFoot,27885,St. Pauli,Eintracht Frankfurt,0,1,2025-01-11 14:30:00,Rasmus Kristensen,Pass
+611426,5,BlockedShot,0.845999984741211,0.30100000381469727,0.035601601004600525,Hugo Ekitike,h,8995,OpenPlay,2024,RightFoot,27889,Eintracht Frankfurt,Freiburg,4,1,2025-01-14 19:30:00,Hugo Larsson,Pass
+611430,16,BlockedShot,0.8430000305175781,0.30700000762939456,0.03601568937301636,Hugo Ekitike,h,8995,OpenPlay,2024,RightFoot,27889,Eintracht Frankfurt,Freiburg,4,1,2025-01-14 19:30:00,Mario Götze,Pass
+611431,22,BlockedShot,0.855999984741211,0.6609999847412109,0.05987114459276199,Hugo Ekitike,h,8995,OpenPlay,2024,LeftFoot,27889,Eintracht Frankfurt,Freiburg,4,1,2025-01-14 19:30:00,Mario Götze,Pass
+611434,38,BlockedShot,0.799000015258789,0.38,0.035505011677742004,Hugo Ekitike,h,8995,OpenPlay,2024,RightFoot,27889,Eintracht Frankfurt,Freiburg,4,1,2025-01-14 19:30:00,Hugo Larsson,Pass
+611436,44,MissedShots,0.8090000152587891,0.315,0.05622159317135811,Hugo Ekitike,h,8995,OpenPlay,2024,RightFoot,27889,Eintracht Frankfurt,Freiburg,4,1,2025-01-14 19:30:00,Mario Götze,BallRecovery
+611437,46,MissedShots,0.8119999694824219,0.55,0.05690840259194374,Hugo Ekitike,h,8995,OpenPlay,2024,RightFoot,27889,Eintracht Frankfurt,Freiburg,4,1,2025-01-14 19:30:00,Mario Götze,Pass
+611441,51,BlockedShot,0.9690000152587891,0.4570000076293945,0.12364716082811356,Hugo Ekitike,h,8995,SetPiece,2024,Head,27889,Eintracht Frankfurt,Freiburg,4,1,2025-01-14 19:30:00,Omar Marmoush,Aerial
+611449,70,Goal,0.8819999694824219,0.445,0.43333765864372253,Hugo Ekitike,h,8995,OpenPlay,2024,RightFoot,27889,Eintracht Frankfurt,Freiburg,4,1,2025-01-14 19:30:00,Mario Götze,Chipped
+611450,73,MissedShots,0.9680000305175781,0.36200000762939455,0.10641490668058395,Hugo Ekitike,h,8995,OpenPlay,2024,RightFoot,27889,Eintracht Frankfurt,Freiburg,4,1,2025-01-14 19:30:00,Omar Marmoush,Chipped
+611952,4,MissedShots,0.9119999694824219,0.4640000152587891,0.08167829364538193,Hugo Ekitike,h,8995,FromCorner,2024,Head,27898,Eintracht Frankfurt,Borussia Dortmund,2,0,2025-01-17 19:30:00,Nathaniel Brown,Cross
+611954,17,Goal,0.9330000305175781,0.4329999923706055,0.48699951171875,Hugo Ekitike,h,8995,OpenPlay,2024,RightFoot,27898,Eintracht Frankfurt,Borussia Dortmund,2,0,2025-01-17 19:30:00,Rasmus Kristensen,Pass
+611957,28,SavedShot,0.905,0.6559999847412109,0.12709033489227295,Hugo Ekitike,h,8995,OpenPlay,2024,RightFoot,27898,Eintracht Frankfurt,Borussia Dortmund,2,0,2025-01-17 19:30:00,Ellyes Skhiri,Chipped
+611960,33,MissedShots,0.870999984741211,0.39099998474121095,0.12625543773174286,Hugo Ekitike,h,8995,OpenPlay,2024,RightFoot,27898,Eintracht Frankfurt,Borussia Dortmund,2,0,2025-01-17 19:30:00,Ansgar Knauff,Pass
+611965,49,SavedShot,0.715999984741211,0.4829999923706055,0.020117219537496567,Hugo Ekitike,h,8995,OpenPlay,2024,RightFoot,27898,Eintracht Frankfurt,Borussia Dortmund,2,0,2025-01-17 19:30:00,Nathaniel Brown,Pass
+613860,20,SavedShot,0.855999984741211,0.44599998474121094,0.09742168337106705,Hugo Ekitike,a,8995,OpenPlay,2024,LeftFoot,27906,Hoffenheim,Eintracht Frankfurt,2,2,2025-01-26 14:30:00,Ansgar Knauff,Pass
+613861,25,Goal,0.885,0.5,0.75777667760849,Hugo Ekitike,a,8995,Penalty,2024,RightFoot,27906,Hoffenheim,Eintracht Frankfurt,2,2,2025-01-26 14:30:00,,Standard
+613863,30,SavedShot,0.8219999694824218,0.5559999847412109,0.12316930294036865,Hugo Ekitike,a,8995,OpenPlay,2024,RightFoot,27906,Hoffenheim,Eintracht Frankfurt,2,2,2025-01-26 14:30:00,,Dispossessed
+613869,47,MissedShots,0.8830000305175781,0.24299999237060546,0.0881330594420433,Hugo Ekitike,a,8995,OpenPlay,2024,RightFoot,27906,Hoffenheim,Eintracht Frankfurt,2,2,2025-01-26 14:30:00,,BlockedPass
+613880,68,MissedShots,0.9380000305175781,0.47299999237060547,0.06819888949394226,Hugo Ekitike,a,8995,FromCorner,2024,Head,27906,Hoffenheim,Eintracht Frankfurt,2,2,2025-01-26 14:30:00,Farès Chaïbi,Aerial
+613882,70,Goal,0.965,0.524000015258789,0.7899624705314636,Hugo Ekitike,a,8995,OpenPlay,2024,RightFoot,27906,Hoffenheim,Eintracht Frankfurt,2,2,2025-01-26 14:30:00,Rasmus Kristensen,Pass
+613885,74,SavedShot,0.9359999847412109,0.29600000381469727,0.06759466230869293,Hugo Ekitike,a,8995,OpenPlay,2024,RightFoot,27906,Hoffenheim,Eintracht Frankfurt,2,2,2025-01-26 14:30:00,,None
+613884,74,SavedShot,0.8869999694824219,0.37,0.10168246924877167,Hugo Ekitike,a,8995,OpenPlay,2024,RightFoot,27906,Hoffenheim,Eintracht Frankfurt,2,2,2025-01-26 14:30:00,Farès Chaïbi,Pass
+615490,10,BlockedShot,0.8690000152587891,0.6730000305175782,0.05108616501092911,Hugo Ekitike,h,8995,OpenPlay,2024,RightFoot,27919,Eintracht Frankfurt,Wolfsburg,1,1,2025-02-02 14:30:00,,None
+615502,73,SavedShot,0.8780000305175781,0.4209999847412109,0.05868944153189659,Hugo Ekitike,h,8995,OpenPlay,2024,LeftFoot,27919,Eintracht Frankfurt,Wolfsburg,1,1,2025-02-02 14:30:00,Hugo Larsson,Cross
+615504,75,ShotOnPost,0.935,0.720999984741211,0.04541771486401558,Hugo Ekitike,h,8995,OpenPlay,2024,LeftFoot,27919,Eintracht Frankfurt,Wolfsburg,1,1,2025-02-02 14:30:00,Jean Négoce,Pass
+616212,30,Goal,0.9780000305175781,0.47400001525878904,0.9100602269172668,Hugo Ekitike,a,8995,OpenPlay,2024,RightFoot,27929,Borussia M.Gladbach,Eintracht Frankfurt,1,1,2025-02-08 17:30:00,,Rebound
+616213,35,SavedShot,0.794000015258789,0.5970000076293945,0.03600633889436722,Hugo Ekitike,a,8995,OpenPlay,2024,RightFoot,27929,Borussia M.Gladbach,Eintracht Frankfurt,1,1,2025-02-08 17:30:00,Michy Batshuayi,Pass
+616214,36,ShotOnPost,0.9819999694824219,0.4420000076293945,0.6017722487449646,Hugo Ekitike,a,8995,OpenPlay,2024,RightFoot,27929,Borussia M.Gladbach,Eintracht Frankfurt,1,1,2025-02-08 17:30:00,Ansgar Knauff,Cross
+616217,44,MissedShots,0.8030000305175782,0.6730000305175782,0.029893729835748672,Hugo Ekitike,a,8995,OpenPlay,2024,RightFoot,27929,Borussia M.Gladbach,Eintracht Frankfurt,1,1,2025-02-08 17:30:00,Arthur Theate,Chipped
+616218,54,BlockedShot,0.7230000305175781,0.6780000305175782,0.012802038341760635,Hugo Ekitike,a,8995,OpenPlay,2024,RightFoot,27929,Borussia M.Gladbach,Eintracht Frankfurt,1,1,2025-02-08 17:30:00,Nathaniel Brown,Pass
+616222,71,BlockedShot,0.8980000305175782,0.4420000076293945,0.1266600489616394,Hugo Ekitike,a,8995,OpenPlay,2024,RightFoot,27929,Borussia M.Gladbach,Eintracht Frankfurt,1,1,2025-02-08 17:30:00,Mario Götze,Pass
+616227,89,MissedShots,0.93,0.509000015258789,0.13695725798606873,Hugo Ekitike,a,8995,SetPiece,2024,Head,27929,Borussia M.Gladbach,Eintracht Frankfurt,1,1,2025-02-08 17:30:00,Can Uzun,Cross
+617837,7,SavedShot,0.855999984741211,0.4809999847412109,0.02035449631512165,Hugo Ekitike,h,8995,OpenPlay,2024,Head,27933,Eintracht Frankfurt,Holstein Kiel,3,1,2025-02-16 16:30:00,Hugo Larsson,Cross
+617840,12,MissedShots,0.85,0.4640000152587891,0.09168647974729538,Hugo Ekitike,h,8995,OpenPlay,2024,RightFoot,27933,Eintracht Frankfurt,Holstein Kiel,3,1,2025-02-16 16:30:00,Mario Götze,Pass
+617841,13,SavedShot,0.8519999694824218,0.45,0.09323380887508392,Hugo Ekitike,h,8995,OpenPlay,2024,RightFoot,27933,Eintracht Frankfurt,Holstein Kiel,3,1,2025-02-16 16:30:00,Can Uzun,Pass
+617851,41,BlockedShot,0.9069999694824219,0.4620000076293945,0.1345280557870865,Hugo Ekitike,h,8995,OpenPlay,2024,RightFoot,27933,Eintracht Frankfurt,Holstein Kiel,3,1,2025-02-16 16:30:00,Rasmus Kristensen,Cross
+617852,44,SavedShot,0.885,0.5,0.75777667760849,Hugo Ekitike,h,8995,Penalty,2024,RightFoot,27933,Eintracht Frankfurt,Holstein Kiel,3,1,2025-02-16 16:30:00,,Standard
+617854,48,MissedShots,0.785,0.44,0.0702689066529274,Hugo Ekitike,h,8995,OpenPlay,2024,RightFoot,27933,Eintracht Frankfurt,Holstein Kiel,3,1,2025-02-16 16:30:00,Can Uzun,TakeOn
+617857,66,SavedShot,0.8769999694824219,0.33799999237060546,0.08600226789712906,Hugo Ekitike,h,8995,OpenPlay,2024,RightFoot,27933,Eintracht Frankfurt,Holstein Kiel,3,1,2025-02-16 16:30:00,Mahmoud Dahoud,Pass
+619136,5,MissedShots,0.8830000305175781,0.43200000762939456,0.10865737497806549,Hugo Ekitike,a,8995,OpenPlay,2024,RightFoot,27940,Bayern Munich,Eintracht Frankfurt,4,0,2025-02-23 16:30:00,Can Uzun,Pass
+620196,10,MissedShots,0.8869999694824219,0.35400001525878905,0.10218925774097443,Hugo Ekitike,h,8995,OpenPlay,2024,RightFoot,27951,Eintracht Frankfurt,Bayer Leverkusen,1,4,2025-03-01 17:30:00,Sepe Elye Wahi,Pass
+620206,36,Goal,0.9269999694824219,0.40700000762939453,0.6126542687416077,Hugo Ekitike,h,8995,OpenPlay,2024,LeftFoot,27951,Eintracht Frankfurt,Bayer Leverkusen,1,4,2025-03-01 17:30:00,,TakeOn
+620209,40,MissedShots,0.8830000305175781,0.3270000076293945,0.11403606086969376,Hugo Ekitike,h,8995,OpenPlay,2024,LeftFoot,27951,Eintracht Frankfurt,Bayer Leverkusen,1,4,2025-03-01 17:30:00,Rasmus Kristensen,TakeOn
+620214,64,SavedShot,0.9269999694824219,0.6730000305175782,0.06512631475925446,Hugo Ekitike,h,8995,OpenPlay,2024,RightFoot,27951,Eintracht Frankfurt,Bayer Leverkusen,1,4,2025-03-01 17:30:00,Nathaniel Brown,Pass
+620215,87,MissedShots,0.909000015258789,0.3189999961853027,0.061114560812711716,Hugo Ekitike,h,8995,OpenPlay,2024,RightFoot,27951,Eintracht Frankfurt,Bayer Leverkusen,1,4,2025-03-01 17:30:00,Ellyes Skhiri,Pass
+621865,66,BlockedShot,0.9180000305175782,0.3340000152587891,0.058601200580596924,Hugo Ekitike,h,8995,OpenPlay,2024,RightFoot,27961,Eintracht Frankfurt,Union Berlin,1,2,2025-03-09 14:30:00,Mario Götze,Chipped
+621873,94,SavedShot,0.885,0.5,0.75777667760849,Hugo Ekitike,h,8995,Penalty,2024,RightFoot,27961,Eintracht Frankfurt,Union Berlin,1,2,2025-03-09 14:30:00,,Standard
+623463,11,MissedShots,0.9219999694824219,0.3579999923706055,0.3130342662334442,Hugo Ekitike,a,8995,OpenPlay,2024,RightFoot,27974,Bochum,Eintracht Frankfurt,1,3,2025-03-16 15:30:00,Mario Götze,Pass
+623477,65,BlockedShot,0.8819999694824219,0.3820000076293945,0.12312427163124084,Hugo Ekitike,a,8995,OpenPlay,2024,RightFoot,27974,Bochum,Eintracht Frankfurt,1,3,2025-03-16 15:30:00,Ansgar Knauff,Pass
+623480,70,BlockedShot,0.850999984741211,0.51,0.12159246951341629,Hugo Ekitike,a,8995,OpenPlay,2024,RightFoot,27974,Bochum,Eintracht Frankfurt,1,3,2025-03-16 15:30:00,Nathaniel Brown,Pass
+624310,3,BlockedShot,0.8119999694824219,0.5170000076293946,0.05124781280755997,Hugo Ekitike,h,8995,OpenPlay,2024,LeftFoot,27978,Eintracht Frankfurt,VfB Stuttgart,1,0,2025-03-29 17:30:00,,None
+624319,55,MissedShots,0.845999984741211,0.6990000152587891,0.05683382228016853,Hugo Ekitike,h,8995,OpenPlay,2024,RightFoot,27978,Eintracht Frankfurt,VfB Stuttgart,1,0,2025-03-29 17:30:00,Jean Négoce,Pass
+624320,55,BlockedShot,0.855999984741211,0.500999984741211,0.35758593678474426,Hugo Ekitike,h,8995,OpenPlay,2024,RightFoot,27978,Eintracht Frankfurt,VfB Stuttgart,1,0,2025-03-29 17:30:00,Mario Götze,Pass
+624324,62,MissedShots,0.9019999694824219,0.6419999694824219,0.08918341249227524,Hugo Ekitike,h,8995,OpenPlay,2024,LeftFoot,27978,Eintracht Frankfurt,VfB Stuttgart,1,0,2025-03-29 17:30:00,Jean Négoce,Pass
+624330,74,SavedShot,0.9209999847412109,0.505,0.1489628106355667,Hugo Ekitike,h,8995,OpenPlay,2024,RightFoot,27978,Eintracht Frankfurt,VfB Stuttgart,1,0,2025-03-29 17:30:00,Nathaniel Brown,Pass
+625906,19,BlockedShot,0.905,0.6919999694824219,0.059515491127967834,Hugo Ekitike,a,8995,OpenPlay,2024,LeftFoot,27987,Werder Bremen,Eintracht Frankfurt,2,0,2025-04-05 16:30:00,Hugo Larsson,BallTouch
+625915,58,MissedShots,0.8019999694824219,0.6880000305175781,0.07729948312044144,Hugo Ekitike,a,8995,DirectFreekick,2024,RightFoot,27987,Werder Bremen,Eintracht Frankfurt,2,0,2025-04-05 16:30:00,,Standard
+625923,92,MissedShots,0.914000015258789,0.5170000076293946,0.12750254571437836,Hugo Ekitike,a,8995,OpenPlay,2024,Head,27987,Werder Bremen,Eintracht Frankfurt,2,0,2025-04-05 16:30:00,Rasmus Kristensen,Cross
+625924,95,BlockedShot,0.8159999847412109,0.68,0.048483990132808685,Hugo Ekitike,a,8995,OpenPlay,2024,RightFoot,27987,Werder Bremen,Eintracht Frankfurt,2,0,2025-04-05 16:30:00,Kauã Santos,Pass
+627886,4,BlockedShot,0.749000015258789,0.5729999923706055,0.02403639629483223,Hugo Ekitike,h,8995,OpenPlay,2024,RightFoot,27997,Eintracht Frankfurt,FC Heidenheim,3,0,2025-04-13 15:30:00,Can Uzun,Pass
+627892,14,SavedShot,0.8769999694824219,0.624000015258789,0.1014179065823555,Hugo Ekitike,h,8995,OpenPlay,2024,RightFoot,27997,Eintracht Frankfurt,FC Heidenheim,3,0,2025-04-13 15:30:00,Jean Négoce,Pass
+627909,62,SavedShot,0.9219999694824219,0.325,0.09084266424179077,Hugo Ekitike,h,8995,OpenPlay,2024,RightFoot,27997,Eintracht Frankfurt,FC Heidenheim,3,0,2025-04-13 15:30:00,Ellyes Skhiri,Pass
+627912,70,Goal,0.9630000305175781,0.455,0.679847240447998,Hugo Ekitike,h,8995,OpenPlay,2024,RightFoot,27997,Eintracht Frankfurt,FC Heidenheim,3,0,2025-04-13 15:30:00,Nathaniel Brown,Pass
+629177,53,SavedShot,0.8909999847412109,0.2670000076293945,0.028567789122462273,Hugo Ekitike,a,8995,OpenPlay,2024,RightFoot,28008,Augsburg,Eintracht Frankfurt,0,0,2025-04-20 13:30:00,Ellyes Skhiri,Pass
+629184,76,SavedShot,0.914000015258789,0.34599998474121096,0.28739234805107117,Hugo Ekitike,a,8995,OpenPlay,2024,RightFoot,28008,Augsburg,Eintracht Frankfurt,0,0,2025-04-20 13:30:00,Hugo Larsson,Pass
+629187,88,MissedShots,0.9490000152587891,0.315,0.09188040345907211,Hugo Ekitike,a,8995,OpenPlay,2024,RightFoot,28008,Augsburg,Eintracht Frankfurt,0,0,2025-04-20 13:30:00,Jean Négoce,Pass
+630445,37,BlockedShot,0.740999984741211,0.6359999847412109,0.021463733166456223,Hugo Ekitike,h,8995,OpenPlay,2024,RightFoot,28015,Eintracht Frankfurt,RasenBallsport Leipzig,4,0,2025-04-26 16:30:00,Hugo Larsson,Pass
+630451,66,Goal,0.9640000152587891,0.45599998474121095,0.4483345150947571,Hugo Ekitike,h,8995,FromCorner,2024,Head,28015,Eintracht Frankfurt,RasenBallsport Leipzig,4,0,2025-04-26 16:30:00,Jean Négoce,Cross
+632239,0,SavedShot,0.9019999694824219,0.7,0.10520868748426437,Hugo Ekitike,a,8995,OpenPlay,2024,LeftFoot,28026,Mainz 05,Eintracht Frankfurt,1,1,2025-05-04 17:30:00,Ansgar Knauff,Chipped
+632245,46,BlockedShot,0.8059999847412109,0.5170000076293946,0.06829029321670532,Hugo Ekitike,a,8995,OpenPlay,2024,RightFoot,28026,Mainz 05,Eintracht Frankfurt,1,1,2025-05-04 17:30:00,Arthur Theate,Pass
+632251,68,MissedShots,0.860999984741211,0.3920000076293945,0.11303103715181351,Hugo Ekitike,a,8995,OpenPlay,2024,RightFoot,28026,Mainz 05,Eintracht Frankfurt,1,1,2025-05-04 17:30:00,Arthur Theate,Chipped
+632255,87,MissedShots,0.895,0.575,0.40018075704574585,Hugo Ekitike,a,8995,OpenPlay,2024,RightFoot,28026,Mainz 05,Eintracht Frankfurt,1,1,2025-05-04 17:30:00,,BallRecovery
+633636,21,MissedShots,0.8190000152587891,0.4879999923706055,0.06020082160830498,Hugo Ekitike,h,8995,OpenPlay,2024,RightFoot,28033,Eintracht Frankfurt,St. Pauli,2,2,2025-05-11 15:30:00,Nathaniel Brown,Pass
+633639,56,MissedShots,0.805,0.4640000152587891,0.04204811155796051,Hugo Ekitike,h,8995,OpenPlay,2024,LeftFoot,28033,Eintracht Frankfurt,St. Pauli,2,2,2025-05-11 15:30:00,Ellyes Skhiri,Pass
+633641,69,SavedShot,0.9119999694824219,0.555,0.04226534441113472,Hugo Ekitike,h,8995,OpenPlay,2024,Head,28033,Eintracht Frankfurt,St. Pauli,2,2,2025-05-11 15:30:00,Rasmus Kristensen,Aerial
+634498,32,SavedShot,0.8580000305175781,0.49900001525878906,0.3901863396167755,Hugo Ekitike,a,8995,OpenPlay,2024,LeftFoot,28043,Freiburg,Eintracht Frankfurt,1,3,2025-05-17 13:30:00,Nathaniel Brown,Pass
+634500,36,SavedShot,0.91,0.6919999694824219,0.04699648916721344,Hugo Ekitike,a,8995,OpenPlay,2024,LeftFoot,28043,Freiburg,Eintracht Frankfurt,1,3,2025-05-17 13:30:00,Ellyes Skhiri,Pass
+634504,59,MissedShots,0.9580000305175781,0.40900001525878904,0.027875622734427452,Hugo Ekitike,a,8995,FromCorner,2024,Head,28043,Freiburg,Eintracht Frankfurt,1,3,2025-05-17 13:30:00,Farès Chaïbi,Aerial
+634510,87,SavedShot,0.885,0.5540000152587891,0.301421582698822,Hugo Ekitike,a,8995,OpenPlay,2024,RightFoot,28043,Freiburg,Eintracht Frankfurt,1,3,2025-05-17 13:30:00,Nathaniel Brown,Pass
